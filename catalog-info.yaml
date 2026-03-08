@@ -1,0 +1,17 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: "Test Helios 1"
+  annotations:
+    backstage.io/kubernetes-id: Test Helios 1
+    backstage.io/kubernetes-label-selector: app.kubernetes.io/name=Test Helios 1
+    backstage.io/kubernetes-namespace: default
+    janus-idp.io/tekton: Test Helios 1
+    tekton.dev/ci-cd: "true"
+    argocd/app-name: Test Helios 1-argocd
+spec:
+  type: service
+  owner: group:default/helios-platform-team
+  lifecycle: experimental
+  providesApis:
+    - Test Helios 1-api
